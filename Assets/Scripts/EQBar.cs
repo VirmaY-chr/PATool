@@ -199,7 +199,7 @@ public class EQBar : MonoBehaviour
             "D:/SteamGames/steamapps/common/Project Arrhythmia/beatmaps/prefabs", false)[0];
 
 
-        gameObject.FindByPath<GraphicRaycaster>("Canvas/block").enabled = false;
+        gameObject.FindByPath<GraphicRaycaster>("Canvas").enabled = false;
 
 
         PaPrefab prefab = new()
@@ -248,7 +248,7 @@ public class EQBar : MonoBehaviour
         stopwatch.Stop();
         Debug.Log($"Prefab is generated in {stopwatch.ElapsedMilliseconds}ms.");
 
-        gameObject.FindByPath<GraphicRaycaster>("Canvas/block").enabled = true;
+        gameObject.FindByPath<GraphicRaycaster>("Canvas").enabled = true;
 
         yield break;
     }
