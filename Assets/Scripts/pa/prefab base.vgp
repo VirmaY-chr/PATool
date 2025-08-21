@@ -1,0 +1,119 @@
+{
+  "n": "PREFAB BASE",
+  "preview": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAATUlEQVRoBe3QAQ0AAADCoPdPbQ8HESgMGDBgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwICB94EBMEAAAaAKg6sAAAAASUVORK5CYII=",
+  "o": 0,
+  "objs": [
+    {
+      "id": "02248b8b-4a23-4c9c-8650-be76a36ad944",
+      "ak_t": 1,
+      "ak_o": 1,
+      "ot": 6,
+      "n": "=BASE=",
+      "gr": 0,
+      "gs": 1,
+      "ed": {},
+      "e": [
+        {
+          "k": [
+            {
+              "ev": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "k": [
+            {
+              "ev": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "k": [
+            {
+              "ev": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "k": [
+            {
+              "ev": [
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ca38daf-b711-48fa-a02a-ad23bf50be4d",
+      "p_id": "02248b8b-4a23-4c9c-8650-be76a36ad944",
+      "ak_t": 1,
+      "ak_o": 1,
+      "ot": 5,
+      "n": "-LINE-",
+      "gr": 0,
+      "gs": 1,
+      "ed": {
+        "b": 1
+      },
+      "e": [
+        {
+          "k": [
+            {
+              "ev": [
+                -8,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "k": [
+            {
+              "ev": [
+                1,
+                1
+              ]
+            },
+            {
+              "t": 0.83,
+              "ev": [
+                1,
+                33
+              ]
+            }
+          ]
+        },
+        {
+          "k": [
+            {
+              "ev": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "k": [
+            {
+              "ev": [
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "p_t": "111"
+    }
+  ],
+  "type": 9
+}

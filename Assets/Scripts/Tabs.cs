@@ -12,6 +12,7 @@ public class TabPair
 }
 public class Tabs : MonoBehaviour
 {
+    public int defaultTab;
     public Color disabled;
     public new Color enabled;
     public List<TabPair> tabs;
@@ -20,7 +21,7 @@ public class Tabs : MonoBehaviour
     {
         for (int i = 0; i < tabs.Count; i++)
             AddListener(i);
-        Switch(0);
+        Switch(defaultTab);
 
         void AddListener(int index) => tabs[index].button.onClick.AddListener(() => Switch(index));
     }
