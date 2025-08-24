@@ -17,6 +17,8 @@ public class Tabs : MonoBehaviour
     public new Color enabled;
     public List<TabPair> tabs;
 
+
+
     void Start()
     {
         for (int i = 0; i < tabs.Count; i++)
